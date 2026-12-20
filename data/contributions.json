@@ -1,22 +1,22 @@
 {
   "username": "harsimran-preet",
-  "generated_at": "2026-12-19T12:12:03Z",
+  "generated_at": "2026-12-20T12:20:29Z",
   "range": {
-    "start": "2025-12-14",
-    "end": "2026-12-19"
+    "start": "2025-12-21",
+    "end": "2026-12-20"
   },
-  "total_contributions": 1349,
-  "active_days": 232,
+  "total_contributions": 1343,
+  "active_days": 231,
   "avg_per_active_day": 5.8,
   "current_streak": {
-    "length": 140,
+    "length": 141,
     "start": "2026-08-02",
-    "end": "2026-12-19"
+    "end": "2026-12-20"
   },
   "longest_streak": {
-    "length": 140,
+    "length": 141,
     "start": "2026-08-02",
-    "end": "2026-12-19"
+    "end": "2026-12-20"
   },
   "best_day": {
     "date": "2026-10-17",
@@ -25,7 +25,7 @@
   "monthly": [
     {
       "month": "2025-12",
-      "total": 58
+      "total": 47
     },
     {
       "month": "2026-01",
@@ -73,38 +73,10 @@
     },
     {
       "month": "2026-12",
-      "total": 57
+      "total": 62
     }
   ],
   "days": [
-    {
-      "date": "2025-12-14",
-      "count": 0
-    },
-    {
-      "date": "2025-12-15",
-      "count": 0
-    },
-    {
-      "date": "2025-12-16",
-      "count": 0
-    },
-    {
-      "date": "2025-12-17",
-      "count": 0
-    },
-    {
-      "date": "2025-12-18",
-      "count": 0
-    },
-    {
-      "date": "2025-12-19",
-      "count": 10
-    },
-    {
-      "date": "2025-12-20",
-      "count": 1
-    },
     {
       "date": "2025-12-21",
       "count": 0
@@ -1559,7 +1531,11 @@
     },
     {
       "date": "2026-12-19",
-      "count": 2
+      "count": 3
+    },
+    {
+      "date": "2026-12-20",
+      "count": 4
     }
   ]
 }
